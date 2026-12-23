@@ -92,6 +92,23 @@
       });
     });
   }
+  // Appearance is website-only, independent from carousel wallpaper selection.
+  const appearanceChoices=[...document.querySelectorAll("[data-appearance-choice]")];
+  function setAppearance(choice,remember=false) {
+    document.documentElement.dataset.appearance=choice;
+    appearanceChoices.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.appearanceChoice===choice)));
+    const themeMeta=document.querySelector('meta[name="theme-color"]');
+    if(themeMeta)themeMeta.content=choice==="light"?"#edf3f4":"#0a0b0d";
+    if(remember){try{localStorage.setItem("mpk-appearance",choice)}catch(e){}}
+  }
+  setAppearance(document.documentElement.dataset.appearance==="light"?"light":"dark");
+  appearanceChoices.forEach(button=>button.addEventListener("click",()=>setAppearance(button.dataset.appearanceChoice,true)));
+  // Game-like visual-only demos; no receiver or permission request is made.
+  document.querySelectorAll(".companion-switch").forEach(button=>button.addEventListener("click",()=>{
+    const next=button.getAttribute("aria-checked")!=="true";
+    button.setAttribute("aria-checked",String(next));
+    button.querySelector(".mock-switch").classList.toggle("off",!next);
+  }));
   // Native button semantics keep click/tap/Enter/Space available without sending a command.
   document.querySelectorAll("button.demo-key").forEach(key=>{
     let releaseTimer;

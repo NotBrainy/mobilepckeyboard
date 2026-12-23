@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0a0b0d">
 <meta name="description" content="Mobile PC Keyboard turns your Android phone into a touchpad, keyboard and desktop companion. Simple local pairing, responsive controls and tools that feel like yours.">
 <meta property="og:title" content="Mobile PC Keyboard — Control your PC. Make it yours.">
@@ -11,6 +11,7 @@
 <meta property="og:type" content="website">
 <title>Mobile PC Keyboard — Control your PC. Make it yours.</title>
 <link rel="icon" href="assets/app-icon.png" type="image/png">
+<script>try{if(localStorage.getItem("mpk-appearance")==="light")document.documentElement.dataset.appearance="light"}catch(e){}</script>
 <link rel="stylesheet" href="styles.css">
 <script src="release.js" defer></script>
 <script src="site.js" defer></script>
@@ -104,7 +105,7 @@
     <article class="feature"><div class="feature-icon"><svg><use href="#i-sparkles"/></svg></div><h3>Your touchpad, your atmosphere.</h3><p>Make your touchpad feel like you. Choose a wallpaper or your own image, fine-tune the darkness, and keep your favorites ready.</p><div class="theme-swatches default-swatches" aria-label="Custom wallpaper design examples"><span class="swatch" title="Event Horizon"><img src="assets/wall-event.png" alt="Event Horizon" width="842" height="1867" loading="lazy"></span><span class="swatch" title="Midnight Desk"><img src="assets/wall-midnight.png" alt="Midnight Desk" width="898" height="1752" loading="lazy"></span><span class="swatch" title="Coastal Drift"><img src="assets/wall-coastal.png" alt="Coastal Drift" width="851" height="1848" loading="lazy"></span><span class="swatch" title="Moonlit Surf"><img src="assets/wall-moonlit.png" alt="Moonlit Surf" width="852" height="1846" loading="lazy"></span></div></article>
     <article class="feature"><div class="feature-icon"><svg><use href="#i-folder"/></svg></div><h3>Files, wherever you are.</h3><p>Explore a connected computer, navigate recent files, and move supported files between your devices.</p><div class="file-visual"><div><svg><use href="#i-folder"/></svg><span>Documents</span><b>›</b></div><div><svg><use href="#i-folder"/></svg><span>Downloads</span><b>›</b></div><div><svg><use href="#i-folder"/></svg><span>Pictures</span><b>›</b></div></div></article>
     <article class="feature"><div class="feature-icon"><svg><use href="#i-terminal"/></svg></div><h3>More than the desktop.</h3><p>Terminal mode supports interactive command-line work on supported receivers. Smart Button gestures bring your favorite actions within reach.</p><div class="terminal-visual"><div><i></i><i></i><i></i><span>Terminal</span></div><code><b>›</b> cd ~/Projects<br><b>›</b> <span class="terminal-cursor"></span></code></div></article>
-    <article class="feature"><div class="feature-icon"><svg><use href="#i-sliders"/></svg></div><h3>Your desktop companion.</h3><p>Play, present, and keep up with your desktop through media controls, presentation mode, device information and supported notifications.</p><div class="permission-visual"><span>Media controls <i class="mock-switch"></i></span><span>Notifications <i class="mock-switch off"></i></span><span>Allow ping <i class="mock-switch off"></i></span></div></article>
+    <article class="feature"><div class="feature-icon"><svg><use href="#i-sliders"/></svg></div><h3>Your desktop companion.</h3><p>Play, present, and keep up with your desktop through media controls, presentation mode, device information and supported notifications.</p><div class="permission-visual" role="group" aria-label="Visual companion settings demo"><button class="companion-switch" type="button" role="switch" aria-checked="true">Media controls <i class="mock-switch" aria-hidden="true"></i></button><button class="companion-switch" type="button" role="switch" aria-checked="false">Notifications <i class="mock-switch off" aria-hidden="true"></i></button><button class="companion-switch" type="button" role="switch" aria-checked="false">Allow ping <i class="mock-switch off" aria-hidden="true"></i></button><small class="demo-note">Try the switches · visual demo only</small></div></article>
   </div>
 </section>
 <section class="section shell theme-showcase" id="appearance">
@@ -113,11 +114,11 @@
       <div class="eyebrow">AT HOME IN YOUR HAND</div>
       <h2>Same control.<br><em>Your way.</em></h2>
       <p>Choose a light or dark appearance that fits the way you work. Keep your touchpad, scrolling and keyboard controls easy to reach, day or night.</p>
-      <p class="showcase-note">Actual Android screenshots.</p>
+      <p class="showcase-note">Actual Android screenshots. Tap either preview to change this website’s appearance.</p>
     </div>
-    <div class="theme-showcase-cards">
-      <figure class="theme-ui-detail dark-detail"><div class="theme-detail-frame"><img src="assets/site-hero-dark.jpg" width="944" height="2048" alt="Dark Android interface, showing a blue touchpad and status controls" loading="lazy"></div><figcaption><span class="swatch-dot dark-dot"></span> Dark</figcaption></figure>
-      <figure class="theme-ui-detail light-detail"><div class="theme-detail-frame"><img src="assets/site-hero-light.jpg" width="941" height="2048" alt="Light Android interface, showing a blue touchpad and status controls" loading="lazy"></div><figcaption><span class="swatch-dot light-dot"></span> Light</figcaption></figure>
+    <div class="theme-showcase-cards" role="group" aria-label="Website appearance">
+      <button class="theme-ui-detail dark-detail appearance-choice" type="button" data-appearance-choice="dark" aria-label="Dark appearance" aria-pressed="true"><span class="theme-detail-frame"><img src="assets/site-hero-dark.jpg" width="944" height="2048" alt="Dark Android interface, showing a blue touchpad and status controls" loading="lazy"></span><span class="appearance-label"><span class="swatch-dot dark-dot"></span> Dark</span></button>
+      <button class="theme-ui-detail light-detail appearance-choice" type="button" data-appearance-choice="light" aria-label="Light appearance" aria-pressed="false"><span class="theme-detail-frame"><img src="assets/site-hero-light.jpg" width="941" height="2048" alt="Light Android interface, showing a blue touchpad and status controls" loading="lazy"></span><span class="appearance-label"><span class="swatch-dot light-dot"></span> Light</span></button>
     </div>
   </div>
 </section>
