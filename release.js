@@ -15,6 +15,7 @@ window.MPK_RELEASE = {
     "detail": "Portable TAR.GZ \u00b7 Linux x64 X11 Wi-Fi beta \u00b7 26.2 MB"
   },
   "releasesUrl": "https://github.com/NotBrainy/mobile-pc-keyboard-downloads/releases/tag/v1.0.0-beta.1",
+  "checksumUrl": "https://github.com/NotBrainy/mobile-pc-keyboard-downloads/releases/download/v1.0.0-beta.1/RELEASE-SHA256SUMS.txt",
   "proLive": false,
   "proDescription": "",
   "proNote": ""

@@ -6,10 +6,10 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0a0b0d">
 <meta name="description" content="Mobile PC Keyboard turns your Android phone into a touchpad, keyboard and desktop companion. Simple local pairing, responsive controls and tools that feel like yours.">
-<meta property="og:title" content="Mobile PC Keyboard — Your phone is your remote.">
-<meta property="og:description" content="Control your desktop with the phone already in your hand.">
+<meta property="og:title" content="Mobile PC Keyboard — Control your PC. Make it yours.">
+<meta property="og:description" content="Control your PC with your phone, personalize your touchpad and reach PC-style keys.">
 <meta property="og:type" content="website">
-<title>Mobile PC Keyboard — Your phone is your remote.</title>
+<title>Mobile PC Keyboard — Control your PC. Make it yours.</title>
 <link rel="icon" href="assets/app-icon.png" type="image/png">
 <link rel="stylesheet" href="styles.css">
 <script src="release.js" defer></script>
@@ -21,7 +21,7 @@
   <div class="shell nav-wrap">
     <a class="brand" href="#home" aria-label="Mobile PC Keyboard home">
       <img src="assets/app-icon.png" alt="" width="38" height="38">
-      <span>mobile<span class="brand-lighter">pc</span><br><span class="brand-small">KEYBOARD</span></span>
+      <span>mobile<span class="brand-lighter">PC</span><br><span class="brand-small">KEYBOARD</span></span>
     </a>
     <nav aria-label="Main navigation">
       <a href="#features">Features</a><a href="#setup">How it works</a><a href="#pro">Pro</a><a href="#faq">FAQ</a>
@@ -30,114 +30,153 @@
   </div>
 </header>
 <main id="main">
+<div class="hero-stage">
+  <div class="hero-wallpaper-layers" aria-hidden="true">
+    <img class="hero-wallpaper" data-wall="event-horizon" src="assets/wall-event.png" alt="" width="842" height="1867" fetchpriority="high" decoding="async">
+    <img class="hero-wallpaper" data-wall="coastal-drift" src="assets/wall-coastal.png" alt="" width="851" height="1848" decoding="async">
+    <img class="hero-wallpaper" data-wall="moonlit-surf" src="assets/wall-moonlit.png" alt="" width="852" height="1846" decoding="async">
+  </div>
 <section class="hero shell" id="home">
-  <div class="hero-copy">
-    <div class="eyebrow"><span class="status-dot"></span> ANDROID · WINDOWS · LINUX · FREE BETA</div>
-    <h1>Your phone is<br>your <em>remote.</em></h1>
-    <p class="lead">Meet the desktop companion that makes your phone feel like a natural extension of your PC. Mouse, keyboard, and more, right at your fingertips.</p>
+  <div class="hero-copy theme-hero-copy">
+    <div class="eyebrow"><span class="status-dot"></span> ANDROID + DESKTOP · FREE BETA</div>
+    <h1>Control your PC.<br><em>Make it yours.</em></h1>
+    <p class="lead">Your phone becomes a mouse, keyboard and desktop companion. A touchpad that feels like yours, and the PC-style keys you need within reach.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#download"><svg aria-hidden="true"><use href="#i-download"/></svg> Get Mobile PC Keyboard</a>
       <a class="btn btn-ghost" href="#setup"><span class="play" aria-hidden="true">▷</span> See how it works</a>
     </div>
-    <div class="hero-micro"><span><svg aria-hidden="true"><use href="#i-check"/></svg> Core controls stay free</span><span><svg aria-hidden="true"><use href="#i-check"/></svg> No cloud account required for pairing</span></div>
+    <div class="hero-micro"><span><svg aria-hidden="true"><use href="#i-check"/></svg> Core controls stay free</span><span><svg aria-hidden="true"><use href="#i-check"/></svg> Local Wi-Fi pairing</span></div>
   </div>
-  <div class="hero-art" aria-label="An illustrative mockup of a smartphone touchpad beside a desktop pairing interface">
-    <div class="halo"></div><span class="orbit orbit1"></span><span class="orbit orbit2"></span>
-    <div class="scene-label label-a"><span class="status-dot"></span> LOCAL CONNECTION</div>
-    <div class="laptop">
-      <div class="laptop-frame">
-        <div class="laptop-top"><span></span><span></span><span></span><b>Mobile PC Keyboard · Receiver</b></div>
-        <div class="laptop-ui">
-          <div class="laptop-side">
-            <div class="mini-logo"><img src="assets/app-icon.png" alt=""> <span>mobilepc<br><small>KEYBOARD</small></span></div>
-            <span class="mock-nav active">◉ &nbsp; Overview</span><span class="mock-nav">⌘ &nbsp; Devices</span><span class="mock-nav">⚙ &nbsp; Settings</span>
-            <div class="mini-status"><i></i> Receiver ready</div>
-          </div>
-          <div class="laptop-main">
-            <div class="mini-heading">Your devices <small>LOCAL</small></div>
-            <div class="mini-card"><div class="mini-qr" aria-hidden="true"><svg viewBox="0 0 28 28"><path fill="currentColor" d="M1 1h8v8H1zM19 1h8v8h-8zM1 19h8v8H1zM11 2h3v3h-3zM15 7h3v3h-3zM11 10h4v4h-4zM19 11h3v3h-3zM24 11h3v4h-3zM2 11h3v3H2zM7 12h3v5H7zM2 15h3v2H2zM14 15h4v4h-4zM19 17h3v5h-3zM24 17h3v3h-3zM11 21h4v6h-4zM16 24h3v3h-3zM22 24h5v3h-5z"/><path fill="#142224" d="M3 3h4v4H3zM21 3h4v4h-4zM3 21h4v4H3z"/></svg></div><div><b>Ready to connect</b><span>Scan the pairing code with your phone.</span><span class="tiny-pill">Wi-Fi</span></div></div>
-            <div class="mock-perm"><span>Trusted phone</span><b><i></i> Paired</b></div>
-            <div class="mock-perm"><span>Device permissions</span><i class="mock-switch"></i></div>
-          </div>
-        </div>
-      </div>
-      <div class="laptop-deck"></div>
+  <div class="hero-art theme-hero-art" id="theme-demo" data-selected="event-horizon" aria-label="Three actual Android screenshots showing custom wallpapers">
+    <div class="theme-hero-glow"></div>
+    <span class="theme-hero-orbit"></span>
+    <div class="theme-hero-label">MAKE IT YOURS</div>
+    <figure class="theme-mock theme-card" data-pos="left" data-look="coastal-drift" aria-label="Coastal Drift, actual Android screenshot">
+<div class="theme-mock-case screenshot-case"><img class="theme-phone-screen" src="assets/hero-coastal.jpg" width="940" height="2048" alt="Coastal Drift theme on Mobile PC Keyboard" decoding="async"></div>
+<figcaption>Coastal Drift</figcaption>
+</figure>
+    <figure class="theme-mock theme-card" data-pos="right" data-look="moonlit-surf" aria-label="Moonlit Surf, actual Android screenshot">
+<div class="theme-mock-case screenshot-case"><img class="theme-phone-screen" src="assets/hero-moonlit.jpg" width="940" height="2048" alt="Moonlit Surf theme on Mobile PC Keyboard" decoding="async"></div>
+<figcaption>Moonlit Surf</figcaption>
+</figure>
+    <figure class="theme-mock theme-card" data-pos="main" data-look="event-horizon" aria-label="Event Horizon, actual Android screenshot">
+<div class="theme-mock-case screenshot-case"><img class="theme-phone-screen" src="assets/hero-event.jpg" width="942" height="2048" alt="Event Horizon theme on Mobile PC Keyboard" decoding="async"></div>
+<figcaption>Event Horizon</figcaption>
+</figure>
+    <div class="theme-picker" role="group" aria-label="Try a theme">
+      <button class="theme-chip" type="button" data-theme-choice="coastal-drift" aria-pressed="false"><i class="chip-coastal-drift"></i>Coastal Drift</button>
+      <button class="theme-chip" type="button" data-theme-choice="event-horizon" aria-pressed="true"><i class="chip-event-horizon"></i>Event Horizon</button>
+      <button class="theme-chip" type="button" data-theme-choice="moonlit-surf" aria-pressed="false"><i class="chip-moonlit-surf"></i>Moonlit Surf</button>
     </div>
-    <div class="phone">
-      <div class="notch"></div>
-      <div class="phone-screen">
-        <div class="phone-status"><span>9:41</span><span>••• <b>▰</b></span></div>
-        <div class="phone-top"><span class="hamb">☰</span><span class="phone-online"><i></i> Connected</span><span>▰ <small>84%</small></span></div>
-        <div class="phone-toolbar"><span>⌘</span><span>ESC</span><span>↵</span><span>···</span></div>
-        <div class="touchpad">
-          <span class="wallpaper-ring ring-one"></span><span class="wallpaper-ring ring-two"></span><span class="wallpaper-ring ring-three"></span><span class="wallpaper-core"></span><span class="touchpad-glow"></span>
-          <svg class="touch-cursor" viewBox="0 0 24 24" fill="none"><path d="M5 2l14 12-7.5 1.2L8 22 5 2z" fill="white" stroke="#122021" stroke-width="1.3"/></svg>
-          <div class="scroll-strip"><b>⌃</b><span></span><b>⌄</b></div><div class="touchpad-label">TOUCHPAD</div>
-        </div>
-        <div class="phone-arrows"><span>↑</span><span>↓</span><span>←</span><span>→</span></div>
-        <div class="phone-clicks"><span></span><span></span></div>
-        <div class="phone-bottom"><span>⌨</span><span class="smart">✧</span><span>▱</span></div>
-        <div class="home-bar"></div>
+    <div class="theme-hero-caption"><span>Actual Android screenshots with custom wallpapers.</span><small>Tap a theme or side phone to bring it forward.</small></div>
+    <div class="theme-sr-only" id="theme-demo-status" role="status" aria-live="polite">Event Horizon theme selected.</div>
+  </div>
+</section>
+</div>
+<section class="section shell keys-showcase" id="special-keys">
+  <div class="keys-showcase-inner">
+    <div class="keys-copy">
+      <div class="eyebrow">THE DIFFERENCE</div>
+      <h2>PC keys.<br><em>In your pocket.</em></h2>
+      <p>Mobile PC Keyboard was built because the remote mouse apps its creator tried left important PC keys out of reach. The result is a touchpad that doubles as a PC-style keyboard and shortcut surface.</p>
+      <div class="keycaps" role="group" aria-label="Interactive key demonstration; no commands sent to computer">
+        <button class="demo-key" type="button" aria-label="Preview Esc key">Esc</button><button class="demo-key" type="button" aria-label="Preview Tab key">Tab</button><button class="demo-key" type="button" aria-label="Preview Ctrl key">Ctrl</button><button class="demo-key" type="button" aria-label="Preview Alt key">Alt</button><button class="demo-key" type="button" aria-label="Preview Shift key">Shift</button><button class="demo-key" type="button" aria-label="Preview F1 key">F1</button><button class="demo-key" type="button" aria-label="Preview F2 key">F2</button><button class="demo-key" type="button" aria-label="Preview F3 key">F3</button><span class="demo-key key-ellipsis" aria-hidden="true">…</span><button class="demo-key" type="button" aria-label="Preview F12 key">F12</button>
       </div>
+      <p class="keys-scope">Try the keys to feel the difference. This demonstration sends no commands.</p>
     </div>
-    <div class="scene-label label-b"><svg aria-hidden="true"><use href="#i-lock"/></svg> Trusted pairing</div>
-    <div class="visual-caption">Illustrative product preview — not a live screenshot.</div>
+    <figure class="keys-detail">
+      <div class="keys-detail-crop"><img src="assets/site-special-keys.jpg" width="936" height="2048" alt="Actual Android special-key grid showing Esc, Tab, modifiers, navigation keys, and F1 to F12" loading="lazy"></div>
+      <figcaption>Actual Android UI detail</figcaption>
+    </figure>
   </div>
 </section>
 <div class="shell signal-bar" aria-label="Product highlights">
   <div><svg aria-hidden="true"><use href="#i-mouse"/></svg><span><strong>Move naturally</strong><small>Mouse & gestures</small></span></div>
-  <div><svg aria-hidden="true"><use href="#i-keyboard"/></svg><span><strong>Type instantly</strong><small>Keyboard & shortcuts</small></span></div>
+  <div><svg aria-hidden="true"><use href="#i-keyboard"/></svg><span><strong>Reach PC keys</strong><small>F1–F12 & modifiers</small></span></div>
   <div><svg aria-hidden="true"><use href="#i-wifi"/></svg><span><strong>Stay connected</strong><small>Local Wi-Fi pairing</small></span></div>
   <div><svg aria-hidden="true"><use href="#i-sparkles"/></svg><span><strong>Make it yours</strong><small>Personalized themes</small></span></div>
 </div>
 <section class="section shell" id="features">
   <div class="section-heading"><div class="eyebrow">THE EXPERIENCE</div><h2>Not just a mouse.<br><em>A whole new way to work.</em></h2><p>Designed for the moment your laptop is across the room, your keyboard stops responding, or your phone is simply the easiest thing to reach.</p></div>
   <div class="feature-grid">
-    <article class="feature feature-primary"><div class="feature-icon"><svg><use href="#i-mouse"/></svg></div><span class="feature-tag">ESSENTIAL</span><h3>Everything your mouse does.</h3><p>Use a touchpad for pointer movement, clicks, scrolling, arrows and gestures. Keep the keyboard and shortcuts close, without hunting for another device.</p><div class="gesture-visual"><span class="gesture-track"><b>↗</b><b>↘</b><b>↖</b></span><span class="gesture-badge">Touch · Swipe · Click</span></div></article>
-    <article class="feature"><div class="feature-icon"><svg><use href="#i-shield"/></svg></div><span class="feature-tag">ESSENTIAL</span><h3>Get connected. Stay connected.</h3><p>Pair locally with the receiver on your PC. Trusted-device pairing and the automatic recovery window help you get back in after a disconnect.</p><div class="pair-visual"><span class="pair-device"><svg><use href="#i-phone"/></svg></span><span class="pair-line"><i></i></span><span class="pair-device"><svg><use href="#i-monitor"/></svg></span></div></article>
-    <article class="feature"><div class="feature-icon"><svg><use href="#i-sparkles"/></svg></div><span class="feature-tag pro-tag">PRO PREVIEW</span><h3>Your touchpad, your atmosphere.</h3><p>Choose a color palette or a personal image. Tune the darkness, browse cached favorites and make the wallpaper feel part of the controls.</p><div class="theme-swatches" aria-label="Illustrative theme color palettes"><span class="swatch swatch1"></span><span class="swatch swatch2"></span><span class="swatch swatch3"></span><span class="swatch swatch4"></span></div></article>
-    <article class="feature"><div class="feature-icon"><svg><use href="#i-folder"/></svg></div><span class="feature-tag pro-tag">PRO PREVIEW</span><h3>Files, wherever you are.</h3><p>Browse your connected PC, navigate recent files, and move supported files between devices. A useful companion when your computer isn't within reach.</p><div class="file-visual"><div><svg><use href="#i-folder"/></svg><span>Documents</span><b>›</b></div><div><svg><use href="#i-folder"/></svg><span>Downloads</span><b>›</b></div><div><svg><use href="#i-folder"/></svg><span>Pictures</span><b>›</b></div></div></article>
-    <article class="feature"><div class="feature-icon"><svg><use href="#i-terminal"/></svg></div><span class="feature-tag pro-tag">PRO PREVIEW</span><h3>More than the desktop.</h3><p>Terminal mode supports interactive command-line work on supported receivers. Smart Button gestures bring your favorite actions within reach.</p><div class="terminal-visual"><div><i></i><i></i><i></i><span>Terminal</span></div><code><b>›</b> cd ~/Projects<br><b>›</b> <span class="terminal-cursor"></span></code></div></article>
-    <article class="feature"><div class="feature-icon"><svg><use href="#i-sliders"/></svg></div><span class="feature-tag pro-tag">PRO PREVIEW</span><h3>A companion, with boundaries.</h3><p>Optional media controls, presentation mode, device information and supported message notifications. Grant companion permissions per device, when you need them.</p><div class="permission-visual"><span>Media controls <i class="mock-switch"></i></span><span>Notifications <i class="mock-switch off"></i></span><span>Allow ping <i class="mock-switch off"></i></span></div></article>
+    <article class="feature feature-primary"><div class="feature-icon"><svg><use href="#i-mouse"/></svg></div><h3>Keyboard and mouse, together.</h3><p>Move the pointer, scroll and click, then reach the keyboard, function-key grid and familiar shortcuts without switching devices.</p><div class="gesture-visual"><span class="gesture-track"><b>↗</b><b>↘</b><b>↖</b></span><span class="gesture-badge">Touch · Swipe · Click</span></div></article>
+    <article class="feature"><div class="feature-icon"><svg><use href="#i-shield"/></svg></div><h3>Get connected. Stay connected.</h3><p>Pair locally with the receiver on your PC. Trusted-device pairing and the automatic recovery window help you get back in after a disconnect.</p><div class="pair-visual"><span class="pair-device"><svg><use href="#i-phone"/></svg></span><span class="pair-line"><i></i></span><span class="pair-device"><svg><use href="#i-monitor"/></svg></span></div></article>
+    <article class="feature"><div class="feature-icon"><svg><use href="#i-sparkles"/></svg></div><h3>Your touchpad, your atmosphere.</h3><p>Make your touchpad feel like you. Choose a wallpaper or your own image, fine-tune the darkness, and keep your favorites ready.</p><div class="theme-swatches default-swatches" aria-label="Custom wallpaper design examples"><span class="swatch" title="Event Horizon"><img src="assets/wall-event.png" alt="Event Horizon" width="842" height="1867" loading="lazy"></span><span class="swatch" title="Midnight Desk"><img src="assets/wall-midnight.png" alt="Midnight Desk" width="898" height="1752" loading="lazy"></span><span class="swatch" title="Coastal Drift"><img src="assets/wall-coastal.png" alt="Coastal Drift" width="851" height="1848" loading="lazy"></span><span class="swatch" title="Moonlit Surf"><img src="assets/wall-moonlit.png" alt="Moonlit Surf" width="852" height="1846" loading="lazy"></span></div></article>
+    <article class="feature"><div class="feature-icon"><svg><use href="#i-folder"/></svg></div><h3>Files, wherever you are.</h3><p>Explore a connected computer, navigate recent files, and move supported files between your devices.</p><div class="file-visual"><div><svg><use href="#i-folder"/></svg><span>Documents</span><b>›</b></div><div><svg><use href="#i-folder"/></svg><span>Downloads</span><b>›</b></div><div><svg><use href="#i-folder"/></svg><span>Pictures</span><b>›</b></div></div></article>
+    <article class="feature"><div class="feature-icon"><svg><use href="#i-terminal"/></svg></div><h3>More than the desktop.</h3><p>Terminal mode supports interactive command-line work on supported receivers. Smart Button gestures bring your favorite actions within reach.</p><div class="terminal-visual"><div><i></i><i></i><i></i><span>Terminal</span></div><code><b>›</b> cd ~/Projects<br><b>›</b> <span class="terminal-cursor"></span></code></div></article>
+    <article class="feature"><div class="feature-icon"><svg><use href="#i-sliders"/></svg></div><h3>Your desktop companion.</h3><p>Play, present, and keep up with your desktop through media controls, presentation mode, device information and supported notifications.</p><div class="permission-visual"><span>Media controls <i class="mock-switch"></i></span><span>Notifications <i class="mock-switch off"></i></span><span>Allow ping <i class="mock-switch off"></i></span></div></article>
   </div>
-  <p class="section-note">Windows and Linux beta builds target core Wi-Fi mouse, keyboard, shortcuts and text clipboard. Advanced files, terminal, companion controls and Bluetooth are not included in these desktop betas. Feature cards preview the longer-term product, not guaranteed beta functionality.</p>
+</section>
+<section class="section shell theme-showcase" id="appearance">
+  <div class="theme-showcase-inner">
+    <div class="theme-showcase-copy">
+      <div class="eyebrow">AT HOME IN YOUR HAND</div>
+      <h2>Same control.<br><em>Your way.</em></h2>
+      <p>Choose a light or dark appearance that fits the way you work. Keep your touchpad, scrolling and keyboard controls easy to reach, day or night.</p>
+      <p class="showcase-note">Actual Android screenshots.</p>
+    </div>
+    <div class="theme-showcase-cards">
+      <figure class="theme-ui-detail dark-detail"><div class="theme-detail-frame"><img src="assets/site-hero-dark.jpg" width="944" height="2048" alt="Dark Android interface, showing a blue touchpad and status controls" loading="lazy"></div><figcaption><span class="swatch-dot dark-dot"></span> Dark</figcaption></figure>
+      <figure class="theme-ui-detail light-detail"><div class="theme-detail-frame"><img src="assets/site-hero-light.jpg" width="941" height="2048" alt="Light Android interface, showing a blue touchpad and status controls" loading="lazy"></div><figcaption><span class="swatch-dot light-dot"></span> Light</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="section shell advanced-gallery-section" id="advanced-preview">
+  <div class="section-heading"><div class="eyebrow">A CLOSER LOOK</div><h2>The desktop, <em>closer to you.</em></h2><p>Explore the companion experience shown on Android and our Linux development receiver.</p></div>
+  <div class="advanced-gallery">
+    <article class="advanced-card advanced-desktop">
+      <div class="advanced-card-head"><div><h3>Manage trusted devices.</h3></div><svg aria-hidden="true"><use href="#i-shield"/></svg></div>
+      <p>Control optional companion permissions, individually for a paired device.</p>
+      <a class="advanced-desktop-shot" href="assets/demo-device-manager.png" target="_blank" rel="noopener" aria-label="Open the full sanitized Device Manager demo screenshot"><img src="assets/demo-device-manager.png" width="1672" height="941" alt="Sanitized example Device Manager on the Linux development receiver, with paired-device permissions" loading="lazy" decoding="async"></a>
+      <small>Linux development interface · example device</small>
+    </article>
+    <article class="advanced-card advanced-mobile">
+      <div class="advanced-card-head"><div><h3>More ways to work.</h3></div><svg aria-hidden="true"><use href="#i-sparkles"/></svg></div>
+      <div class="advanced-phone-pair">
+        <figure><a href="assets/demo-files.png" target="_blank" rel="noopener" aria-label="Open the full sanitized file browser demo screenshot"><img src="assets/demo-files.png" width="849" height="1852" alt="Sanitized Android file browser development screenshot with example cat images" loading="lazy" decoding="async"></a><figcaption>File browser</figcaption></figure>
+        <figure><a href="assets/demo-media.jpg" target="_blank" rel="noopener" aria-label="Open the full sanitized media and presentation demo screenshot"><img src="assets/demo-media.jpg" width="938" height="2048" alt="Sanitized Android media and presentation mode development screenshot" loading="lazy" decoding="async"></a><figcaption>Media &amp; presentation</figcaption></figure>
+      </div>
+      <small>Android connected to Linux development receiver.</small>
+    </article>
+  </div>
 </section>
 <section class="section steps-section" id="setup"><div class="shell">
   <div class="section-heading centered"><div class="eyebrow">QUICK START</div><h2>Three steps. <em>You're in.</em></h2><p>Two devices, one local connection. No complicated setup.</p></div>
   <div class="steps">
-    <article><div class="step-top"><span class="step-num">01</span><svg><use href="#i-monitor"/></svg></div><h3>Get the PC receiver</h3><p>Download the verified receiver for your operating system and launch it. On first use, Windows requires installing the per-PC certificate authority (CA) as instructed by the receiver.</p></article>
+    <article><div class="step-top"><span class="step-num">01</span><svg><use href="#i-monitor"/></svg></div><h3>Get the PC receiver</h3><p>Get the desktop receiver for your operating system, launch it, and follow its first-time setup.</p></article>
     <article><div class="step-top"><span class="step-num">02</span><svg><use href="#i-phone"/></svg></div><h3>Install the Android app</h3><p>Use the official APK, then open Mobile PC Keyboard on your Android phone.</p></article>
-    <article><div class="step-top"><span class="step-num">03</span><svg><use href="#i-qr"/></svg></div><h3>Pair and start controlling</h3><p>Join the same trusted Wi-Fi network. Follow the receiver's pairing instructions. For Windows, core Wi-Fi control is the beta focus.</p></article>
+    <article><div class="step-top"><span class="step-num">03</span><svg><use href="#i-qr"/></svg></div><h3>Pair and start controlling</h3><p>Connect both devices to the same local Wi-Fi network and follow the pairing instructions.</p></article>
   </div>
-  <div class="setup-note"><svg aria-hidden="true"><use href="#i-lock"/></svg> Only pair with computers you own or have permission to control. Install a CA only for your verified receiver and remove it from your trusted certificates if you stop using the app. Do not expose the receiver to the internet.</div>
 </div></section>
 <section id="pro" class="section shell">
-  <div class="section-heading"><div class="eyebrow">MAKE IT YOURS</div><h2>Start with the free beta.<br><em>Meet the Pro preview.</em></h2><p>The beta focuses on local Wi-Fi mouse, keyboard, shortcuts and text clipboard. Pro is a preview of advanced capabilities in development, not a paid product today.</p></div>
+  <div class="section-heading"><div class="eyebrow">SIMPLE PRICING</div><h2>Start free.<br><em>Upgrade when you want.</em></h2><p>The essentials are free. Pro adds the extra tools and customization that make your everyday experience yours.</p></div>
   <div class="pricing">
     <article class="plan">
-      <div class="plan-top"><span class="plan-title">Free beta</span><span class="feature-tag">CORE</span></div>
-      <div class="plan-price">Free<span> / early access</span></div><p>The essential experience, with platform limits clearly noted.</p>
+      <div class="plan-top"><span class="plan-title">Free</span><span class="feature-tag">AVAILABLE</span></div>
+      <div class="plan-price">Free<span> / forever</span></div><p>Everything you need for core mouse and keyboard control.</p>
       <ul><li><svg><use href="#i-check"/></svg>Touchpad, clicks and scrolling</li><li><svg><use href="#i-check"/></svg>Keyboard and essential shortcuts</li><li><svg><use href="#i-check"/></svg>Wi-Fi pairing and connection recovery</li><li><svg><use href="#i-check"/></svg>Manual text clipboard sharing</li></ul>
       <a class="btn btn-outline plan-button" href="#download">Get the app</a>
     </article>
     <article class="plan plan-pro">
-      <div class="plan-top"><span class="plan-title">Pro preview</span><span class="feature-tag pro-tag" id="pro-status">PLANNED</span></div>
-      <div class="plan-price">One-time<span> / upgrade</span></div><p id="pro-description">Planned: try the full experience for 7 days, then decide if Pro is right for you.</p>
-      <ul><li><svg><use href="#i-check"/></svg>Everything in Essential</li><li><svg><use href="#i-check"/></svg>Smart Button and advanced customization</li><li><svg><use href="#i-check"/></svg>Image themes and slideshow</li><li><svg><use href="#i-check"/></svg>Full file browser and terminal</li><li><svg><use href="#i-check"/></svg>Fullscreen, detailed PC status and companion tools</li></ul>
-      <a class="btn btn-primary plan-button" href="#download" id="pro-cta">Explore the release</a>
+      <div class="plan-top"><span class="plan-title">Pro</span><span class="feature-tag pro-tag" id="pro-status">PLANNED</span></div>
+      <div class="plan-price">$1.99<span> / one-time</span></div><p id="pro-description">Planned lifetime upgrade. Pay once, keep the extras.</p>
+      <ul><li><svg><use href="#i-check"/></svg>Everything in Free</li><li><svg><use href="#i-check"/></svg>Smart Button and advanced customization</li><li><svg><use href="#i-check"/></svg>Image themes and slideshow</li><li><svg><use href="#i-check"/></svg>Full file browser and terminal</li><li><svg><use href="#i-check"/></svg>Fullscreen, detailed PC status and companion tools</li></ul>
+      <span class="btn btn-outline plan-button" id="pro-cta" aria-disabled="true">Coming soon</span>
     </article>
   </div>
-  <p class="section-note" id="pro-note">Trial and purchase activation are not yet live. Premium feature availability and final pricing will be shown when purchasing is available.</p>
+  <p class="section-note" id="pro-note">Pro is planned at $1.99 (USD) as a one-time lifetime purchase. Payments and the trial are not yet active; advanced features vary by platform.</p>
 </section>
 <section class="section download-section" id="download"><div class="shell">
   <div class="download-block">
-    <div class="download-copy"><div class="eyebrow"><span class="status-dot"></span> GET STARTED</div><h2>Ready to take<br><em>control?</em></h2><p>Install both the phone app and a desktop receiver. Use official release downloads so you know exactly what you're installing.</p><div class="release-summary" id="release-summary">The free beta release is being prepared. Download links will appear here after Android signing and Windows verification.</div></div>
+    <div class="download-copy"><div class="eyebrow"><span class="status-dot"></span> GET STARTED</div><h2>Ready to take<br><em>control?</em></h2><p>Install both the phone app and a desktop receiver. Use official release downloads so you know exactly what you're installing.</p><div class="release-summary" id="release-summary">The free beta is being prepared. Download links remain disabled until release verification is complete.</div></div>
     <div class="download-cards">
       <article class="download-card"><div class="download-icon android"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><div><h3>Android app</h3><p id="android-detail">APK · Android phone</p></div><a class="download-link" id="android-link" aria-disabled="true" tabindex="-1"><svg><use href="#i-download"/></svg><span>Not yet available</span></a></article>
-      <article class="download-card"><div class="download-icon windows"><svg aria-hidden="true"><use href="#i-windows"/></svg></div><div><h3>Windows receiver</h3><p id="windows-detail">Wi-Fi core receiver · Windows</p></div><a class="download-link" id="windows-link" aria-disabled="true" tabindex="-1"><svg><use href="#i-download"/></svg><span>Not yet available</span></a></article>
-      <article class="download-card" id="linux-card" hidden><div class="download-icon linux"><svg aria-hidden="true"><use href="#i-monitor"/></svg></div><div><h3>Linux receiver</h3><p id="linux-detail">Desktop receiver · Linux</p></div><a class="download-link" id="linux-link" aria-disabled="true" tabindex="-1"><svg><use href="#i-download"/></svg><span>Not yet available</span></a></article>
-      <a class="source-link" id="releases-link" hidden>View all releases on GitHub</a><a class="source-link" href="https://github.com/NotBrainy/mobile-pc-keyboard-downloads/releases/download/v1.0.0-beta.1/RELEASE-SHA256SUMS.txt">Verify Android/Windows checksums (SHA-256)</a><a class="source-link" href="https://github.com/NotBrainy/mobile-pc-keyboard-downloads/releases/download/v1.0.0-beta.1/Mobile-PC-Keyboard-Linux-x64.sha256">Verify Linux checksum (SHA-256)</a><a class="source-link" href="https://github.com/NotBrainy/mobile-pc-keyboard-downloads/blob/main/INSTALL-LINUX.md">Linux installation guide</a>
-      <p class="download-hint">Early builds may be marked as beta. Read their release notes for system requirements and tested compatibility.</p>
+      <article class="download-card"><div class="download-icon windows"><svg aria-hidden="true"><use href="#i-windows"/></svg></div><div><h3>Windows receiver</h3><p id="windows-detail">ZIP · Windows x64 · Wi-Fi core</p></div><a class="download-link" id="windows-link" aria-disabled="true" tabindex="-1"><svg><use href="#i-download"/></svg><span>Not yet available</span></a></article>
+      <article class="download-card" id="linux-card"><div class="download-icon linux"><svg aria-hidden="true"><use href="#i-monitor"/></svg></div><div><h3>Linux receiver</h3><p id="linux-detail">Portable archive · Linux x64 X11 Wi-Fi beta · 26.2 MB</p></div><a class="download-link" id="linux-link" aria-disabled="true" tabindex="-1"><svg><use href="#i-download"/></svg><span>Coming soon</span></a></article>
+      <article class="download-card coming-platform"><div class="download-icon"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><div><h3>iOS app</h3><p>iPhone · planned</p></div><span class="download-link" aria-disabled="true">Coming soon</span></article>
+      <a class="source-link" id="releases-link" hidden>View release notes on GitHub</a>
+      <a class="source-link" id="checksums-link" hidden>SHA-256 checksums</a>
+      <p class="download-hint">For first-time setup, follow the included guide. Windows beta supports Wi-Fi mouse, keyboard, shortcuts and manual text clipboard; Bluetooth, file browser, terminal, companion controls, screenshot-key capture and secure desktop control are not verified on Windows. Linux x64 is an X11 Wi-Fi beta intended for Ubuntu 24.04-family systems and Linux Mint 22 (glibc 2.39+, xclip). Wayland, ARM and Bluetooth are not supported; actual hardware LAN input is not yet verified. See <a href="privacy.html">privacy &amp; permissions</a>, release notes and checksums for installation details.</p>
     </div>
   </div>
 </div></section>
@@ -146,14 +185,14 @@
   <div class="faq-list">
     <details><summary>Do I need to install something on my PC too?</summary><p>Yes. The Android app sends your controls to the Mobile PC Keyboard receiver running on your computer. You'll need the app on both ends.</p></details>
     <details><summary>Does it work without an internet connection?</summary><p>Core controls use a local connection. If both devices are on the same Wi-Fi network, internet access isn't needed for local remote control after setup. Bluetooth availability depends on the supported platform and hardware.</p></details>
-    <details><summary>Which operating systems are supported?</summary><p>Android phones and Windows 10/11 x64 or Linux x64 (X11/Xorg, glibc 2.39+, Ubuntu 24.04 or compatible; Mint 22 family intended) are supported beta targets. Both desktop betas focus on Wi-Fi mouse, keyboard, shortcuts and text clipboard. Bluetooth, Wayland, full files, terminal and companion tools are not included in these releases. Real phone-to-PC hardware testing is still needed. iOS is planned.</p></details>
+    <details><summary>Which operating systems are supported?</summary><p>Android, Windows and Linux x64 beta builds are available; iOS is planned. See the download section for current platform support.</p></details>
     <details><summary>Will the core mouse and keyboard always be free?</summary><p>That's the plan: the essential remote mouse, keyboard and pairing functionality remains free, while advanced convenience features are intended for Pro. The Pro trial and purchase mechanism will be clearly disclosed before any payment is requested.</p></details>
-    <details><summary>Can I control my PC from anywhere?</summary><p>The app is designed for nearby devices and trusted local connections, not unrestricted remote access over the internet. Do not expose the receiver publicly or pair with an unfamiliar device.</p></details>
-    <details><summary>What permissions does Mobile PC Keyboard require?</summary><p>Connectivity permissions depend on your device and connection method. The Windows receiver uses a per-PC CA for HTTPS; only install it if you trust that receiver, and remove it when you no longer use the app. Optional features such as selected notifications and companion controls require separate permission. You can manage trusted devices and companion access in the desktop Device Manager. Only grant permissions for features you intend to use.</p></details>
+    <details><summary>Can I control my PC from anywhere?</summary><p>The app is made for nearby devices on the same local network, not remote control over the open internet.</p></details>
+    <details><summary>What permissions does Mobile PC Keyboard require?</summary><p>The Windows receiver uses a per-PC CA for HTTPS as described in the setup guide. Optional companion features request separate device permissions. See <a href="privacy.html">privacy &amp; permissions</a> for the details.</p></details>
   </div>
 </section>
 </main>
-<footer><div class="shell footer-wrap"><div><a class="brand footer-brand" href="#home"><img src="assets/app-icon.png" alt="" width="36" height="36"><span>mobile<span class="brand-lighter">pc</span><br><span class="brand-small">KEYBOARD</span></span></a><p>Made for the device in your hand.</p></div><div class="footer-links"><a href="#features">Features</a><a href="#pro">Pro</a><a href="#download">Download</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a></div><span class="copyright">© <span id="year">2026</span> Mobile PC Keyboard</span></div></footer>
+<footer><div class="shell footer-wrap"><div><a class="brand footer-brand" href="#home"><img src="assets/app-icon.png" alt="" width="36" height="36"><span>mobile<span class="brand-lighter">PC</span><br><span class="brand-small">KEYBOARD</span></span></a><p>Made for the device in your hand.</p></div><div class="footer-links"><a href="#features">Features</a><a href="#pro">Pro</a><a href="#download">Download</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a></div><span class="copyright">© <span id="year">2026</span> Mobile PC Keyboard</span></div></footer>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><defs>
 <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
 <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
