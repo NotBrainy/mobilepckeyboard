@@ -34,7 +34,7 @@
     if (c.windows && safeUrl(c.windows.url)) {
       const supported = [...document.querySelectorAll(".faq-list details")].find(x => x.querySelector("summary").textContent.includes("operating systems"));
       if (supported) supported.querySelector("p").textContent =
-        "Android and Windows beta builds are available. Windows focuses on core Wi-Fi mouse, keyboard, shortcuts and text clipboard. Consult release notes for tested OS versions and limitations; Bluetooth, full files, terminal and companion features are not verified on Windows. iOS is not currently offered.";
+        "Android phones and Windows 10/11 x64 or Linux x64 (X11/Xorg, glibc 2.39+, Ubuntu 24.04 or compatible; Mint 22 family intended) are supported beta targets. Both desktop betas focus on Wi-Fi mouse, keyboard, shortcuts and text clipboard. Bluetooth, Wayland, full files, terminal and companion tools are not included in these releases. Real phone-to-PC hardware testing is still needed. iOS is planned.";
     }
   }
   if (c.proLive && typeof c.proDescription === "string" && c.proDescription) {
